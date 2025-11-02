@@ -1,0 +1,50 @@
+
+body { font-family: Poppins, sans-serif; }
+
+.hero {
+  background: url("https://images.pexels.com/photos/1458216/pexels-photo-1458216.jpeg") center/cover no-repeat;
+  height: 90vh;
+}
+
+.box {
+  background: #f8f9fa;
+  padding: 15px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: .3s;
+  border: 1px solid #ddd;
+}
+.box:hover {
+  transform: scale(1.05);
+  background: #ffe082;
+}
+.hero {
+  min-height: 100vh;
+  background: #fff;
+}
+
+/* Buttons */
+.btn-orange {
+  background: #ff6a00;
+  color: white;
+  padding: 12px 30px;
+  border-radius: 50px;
+  font-weight: 600;
+}
+.btn-orange:hover {
+  background: #e65a00;
+  color: white;
+}
+
+/* Hero Image Style */
+.bike-img {
+  width: 100%;
+  max-width: 500px;
+  animation: float 3s ease-in-out infinite;
+}
+
+/* Floating animation */
+@keyframes float {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
